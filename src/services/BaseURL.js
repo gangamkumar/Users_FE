@@ -1,0 +1,1 @@
+export const BaseURL = 'https://reqres.in/api/users'
